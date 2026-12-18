@@ -96,7 +96,7 @@ Cognify-AI/
 │       └── vite.config.js
 │
 ├── docs/
-│   └── architecture.webp
+│   └── architecture.png
 │
 ├── .gitignore
 └── README.md
