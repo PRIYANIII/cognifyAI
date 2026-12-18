@@ -39,7 +39,7 @@ Cognify AI follows a Retrieval-Augmented Generation (RAG) architecture that comb
 
 The system accepts three types of input: YouTube transcripts, PDF documents, and custom text.
 
-![Cognify AI - RAG System Architecture](docs/architecture.webp)
+![Cognify AI - RAG System Architecture](docs/architecture.png)
 
 ### Architecture Workflow
 
